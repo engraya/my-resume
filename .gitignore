@@ -8,10 +8,15 @@ db.sqlite3
 media
 __pycache__
 # Environments 
-.env 
 .venv 
 env/ 
 venv/ 
 ENV/ 
 env.bak/ 
 venv.bak/
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
+node_modules
